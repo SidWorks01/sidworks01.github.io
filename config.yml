@@ -50,7 +50,7 @@ params:
     profileMode:
           enabled: true
           title: Siddhant Gupta
-          subtitle: "I am Siddhant Gupta, an undergraduate student in Bachelors of Technology (2022-2026) at the Indian Institute of Technology Roorkee (IITR) and an independent researcher collaborating with various open labs and research groups across multiple universities. My primary focus lies in the fields of Model Interpretability, Agentic AI, Multimodal LLMs, and Benchmarking & Evaluations. I thrive on exploring innovative ideas, designing various architectures and frameworks, as well as training models aligned with my research interests. I’m always eager to connect and engage in meaningful discussions with like-minded individuals passionate about AI and solving real world problems."
+          subtitle: "I like messy, unsexy problems where technical leverage creates outsized business value: •⁠  ⁠Construction • Manufacturing • HVAC • Industrial workflows • Engineering operations Mechanical engineer by degree, AI engineer by obsession. Building AI for industries that still run on spreadsheets, PDFs, unstructured data and "the guy who's been here 20 years." I've spent the last few years working and researching across LLMs, computer vision, voice AI, agents, and machine learning systems, while talking to the people who actually keep businesses running - contractors, manufacturers, operators, engineers, and field teams. I don't believe AI replaces experts. The best operator, technician, engineer, or craftsperson will almost always outperform a machine on judgment, context, and experience. What I do believe is that AI can eliminate the repetitive work around them. Currently building Cadingo (www.cadingo.com), an AI-native platform helping HVAC contractors visualize systems, compare equipment, automate design workflows, and generate quotations faster than traditional processes. If you're building cool things, running an old-school industry, or wondering how AI could actually help your business instead of generating another slide deck, let's chat."
           imageUrl: "picture.png"
           imageWidth: 160
           imageHeight: 160
@@ -68,7 +68,7 @@ params:
 
     socialIcons:
         - name: CV
-          url: dec_2025_resume_sid.pdf
+          url: Siddhant_Resume_Jan2026.pdf
         - name: Email
           url: mailto:writetosiddhant@gmail.com
         - name: LinkedIn
