@@ -24,7 +24,7 @@ menu:
           weight: 4 
 
 params:
-    description: "I am Siddhant Gupta , an undergraduate student and an independent researcher working mainly in the field of model interpretibility, Agentic AI and LLMs."
+    description: "Mechanical engineer by degree, AI engineer by obsession, building cadingo.com for construction, HVAC, manufacturing, and industrial workflows."
     author: Siddhant Gupta
     # googleAnalyticsID: "G-XXXXX"
     DateFormat: "January 2006"
@@ -50,7 +50,7 @@ params:
     profileMode:
           enabled: true
           title: Siddhant Gupta
-          subtitle: "I like messy, unsexy problems where technical leverage creates outsized business value: •⁠  ⁠Construction • Manufacturing • HVAC • Industrial workflows • Engineering operations Mechanical engineer by degree, AI engineer by obsession. Building AI for industries that still run on spreadsheets, PDFs, unstructured data and "the guy who's been here 20 years." I've spent the last few years working and researching across LLMs, computer vision, voice AI, agents, and machine learning systems, while talking to the people who actually keep businesses running - contractors, manufacturers, operators, engineers, and field teams. I don't believe AI replaces experts. The best operator, technician, engineer, or craftsperson will almost always outperform a machine on judgment, context, and experience. What I do believe is that AI can eliminate the repetitive work around them. Currently building Cadingo (www.cadingo.com), an AI-native platform helping HVAC contractors visualize systems, compare equipment, automate design workflows, and generate quotations faster than traditional processes. If you're building cool things, running an old-school industry, or wondering how AI could actually help your business instead of generating another slide deck, let's chat."
+          subtitle: "Mechanical engineer by degree and AI engineer by obsession, I’m drawn to messy, unsexy problems where technical leverage creates outsized business value. I build AI for industries that still run on spreadsheets, PDFs, tribal knowledge, and "the guy who’s been here 20 years," including construction, manufacturing, HVAC, and engineering operations. Over the past few years, I’ve worked across LLMs, computer vision, voice AI, agents, and machine learning systems while spending time with the contractors, engineers, operators, and field teams who actually keep businesses running. I don’t believe AI replaces experts. I believe it amplifies them by removing repetitive work and unlocking their judgment and experience. Currently, I’m building Cadingo, an AI-native platform helping HVAC contractors visualize systems, compare equipment, automate design workflows, and generate quotations faster than traditional processes. Visit us at : cadingo.com. If you’re building in industrial or old-school sectors and want practical AI instead of another slide deck, I’d love to connect."
           imageUrl: "picture.png"
           imageWidth: 160
           imageHeight: 160
