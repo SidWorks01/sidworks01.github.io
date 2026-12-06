@@ -50,7 +50,7 @@ params:
     profileMode:
           enabled: true
           title: Siddhant Gupta
-          subtitle: ""
+          subtitle: "Please visit siddhantgupta.si"
           imageUrl: "picture.png"
           imageWidth: 160
           imageHeight: 160
